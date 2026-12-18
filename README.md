@@ -1,129 +1,189 @@
-## A warm welcome to all visiting! 👋
+# 👋 Welcome! I'm Christian Newkirk
 
-I'm **Christian**, a Full Stack Software Engineer with a background in Mechanical Engineering, building scalable, user-focused applications.
+**Software Engineer | Museum & Cultural Technology | Founder, Living Archive Labs**
 
----
+I'm a software engineer and creative technologist interested in how digital experiences can connect people with art, history, and community stories. I build interactive applications, archival tools, and technology-driven experiences that make information more accessible and engaging.
 
-### 🚀 About Me
-- 💻 Full Stack Engineer experienced in **React, Node.js, and Python**
-- ☁️ Currently building with **Google Cloud Platform (GCP)**
-- 🏢 Software Engineer at Capital One
-- 🌎 Active member of SHPE (Society of Hispanic Professional Engineers)
-- 🤝 Passionate about **community-driven tech, DEI, and storytelling platforms**
+My work brings together software engineering, interaction design, and human-centered storytelling, with a particular interest in museums, archives, and cultural institutions.
 
 ---
 
-### 🛠️ Tech Stack
+## 🏛️ Living Archive Labs
 
-**Frontend:** React, JavaScript, HTML5, CSS3, Bootstrap  
-**Backend:** Node.js, Firebase (Firestore)  
-**Languages:** Python, JavaScript  
-**Cloud / Data:** Google Cloud Platform (learning), Firebase  
-**Game / Interactive Dev:** Unity, Godot, JavaScript (browser games)  
-**Tools & Concepts:** REST APIs, responsive design, component-based architecture
+**Founder & Principal Software Engineer**
 
----
+Building creative technology and digital experiences for museums, cultural organizations, and community-led preservation initiatives.
 
-### 🔥 Featured Projects
+- Developing interactive applications that connect audiences with museum collections and cultural heritage.
+- Exploring digital preservation, archival discovery, and accessible storytelling through software.
+- Collaborating with community organizations on documentary production, oral history, and digital exhibits.
 
-### 🎮 Chao in Space II (Flagship Project)
-**Multi-game web application with integrated gameplay systems**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow)
-![jQuery](https://img.shields.io/badge/jQuery-Frontend-blue)
-![HTML](https://img.shields.io/badge/HTML-Markup-orange)
-![CSS](https://img.shields.io/badge/CSS-Styling-blue)
-
-- Engineered a browser-based game platform combining multiple mini-games (memory, runner, simulation, platformer) into a unified overworld  
-- Designed cross-game state management to coordinate gameplay systems and user progression  
-- Integrated independently built game modules into a cohesive, interactive experience  
-- Tackled complex logic challenges by refactoring tutorial-based code into reusable structures  
-- Tested with 10 users, identifying performance and usability improvements across gameplay modes  
-
-🔗 Play here: https://cpnewkirk.github.io/myGame/  
-🔗 Repo: https://github.com/cpnewkirk/myGame 
+🌐 **Website:** [livingarchivelabs.com](https://livingarchivelabs.com)
 
 ---
 
-### 📱 Trivia Master (Android App)  
-**Mobile trivia application using Unity and Firebase Firestore**
+## 🛠️ Technologies & Tools
 
-![Unity](https://img.shields.io/badge/Unity-Game%20Engine-black)
-![Firebase](https://img.shields.io/badge/Firebase-Firestore-orange)
-![Android](https://img.shields.io/badge/Platform-Android-green)
+**Frontend & Interaction:** React, JavaScript, TypeScript, HTML, CSS, Angular
 
-- Integrated Firestore for dynamic trivia question storage and retrieval  
-- Developed gameplay flow and interactive UI for trivia sessions  
-- Deployed as an installable APK and tested across 5 users on 5 devices  
+**Backend & APIs:** Python, Java, Node.js, REST APIs, Firebase / Firestore
 
-🔗 APK: https://drive.google.com/drive/folders/1849ss-7dQaf6eMoItCsymTqHbl3yrixx?usp=drive_link  
-🔗 Repo: https://github.com/cpnewkirk/Trivia-Master
+**Cloud & Infrastructure:** AWS (Lambda, Step Functions, DynamoDB, S3, IAM), GCP, Docker
 
----
+**Interactive Development:** Unity, Godot, JavaScript, Arduino
 
-### 🎮 The Despair Debacle: Origins  
-**Narrative-driven mystery game built with Godot**
+**Design & Research:** Human-centered design, interaction prototyping, accessibility, qualitative research, archival research
 
-![Godot](https://img.shields.io/badge/Godot-Game%20Engine-blue)
-![GameDev](https://img.shields.io/badge/Focus-Game%20Development-purple)
-
-- Built an interactive story-based game with branching dialogue and puzzle mechanics  
-- Implemented scene transitions, dialogue systems, and core gameplay logic  
-- Focused on user engagement through narrative design and decision-making flow  
-- Customized animations and integrated external assets for immersive gameplay  
-
-🔗 Play here: https://cpnewkirk.itch.io/the-despair-debacle-origins  
-🔗 Repo: https://github.com/cpnewkirk/The-Despair-Debacle-Origins
+**Development Practices:** CI/CD, Git, automated testing, responsive design, distributed systems
 
 ---
 
-### 🌐 Personal Portfolio Website  
-**Responsive React application showcasing projects and blog content**
+## 🔥 Featured Projects
 
-![React](https://img.shields.io/badge/React-Frontend-blue)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-Styling-purple)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow)
+### 🏛️ Museum Games
+**Interactive museum experiences · React · Metropolitan Museum of Art API**
 
-- Developed reusable component-based architecture using React  
-- Implemented responsive design with CSS media queries for cross-device compatibility  
-- Integrated blog content via HTML-to-text processing for dynamic rendering  
+A collection of playful, browser-based experiences that transform museum artworks and historical objects into interactive learning challenges.
 
-🔗 Live: https://cpnewkirk.github.io/myWebsite/  
-🔗 Repo: https://github.com/cpnewkirk/myWebsite  
+- Integrated the Metropolitan Museum of Art's Open Access API to retrieve artwork records, collection information, and publicly available object imagery.
+- Developed multiple game mechanics that encourage close observation, exploration, and engagement with museum objects.
+- Designed a cohesive visual system and reusable React components across multiple game experiences.
+- Built object-based puzzles that connect gameplay with museum collections.
 
-👉 Explore more: https://linktr.ee/cpnewkirk  
-
----
-<!--
-
-### 📊 GitHub Stats
-![Christian's GitHub stats](https://github-readme-stats.vercel.app/api?username=cpnewkirk&show_icons=true&hide_border=true)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=cpnewkirk&layout=pie)](https://github.com/anuraghazra/github-readme-stats)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cpnewkirk&layout=compact&hide_border=true)
-
---- -->
-
-### 🤝 Let’s Connect
-- 🔗 Portfolio: https://linktr.ee/cpnewkirk  
-- 💼 LinkedIn: https://www.linkedin.com/in/cpnewkirk/  
+🔗 **Play the games:** [LIVE URL](https://cpnewkirk.github.io/museumGame/)
+🔗 **Repository:** [GITHUB URL](https://github.com/cpnewkirk/museumGame)
 
 ---
 
-### 💬 Ask Me About
-- Full-stack development (React, Node, Python)  
-- Building scalable applications  
-- Breaking into tech & career growth  
-- DEI and community in tech  
+### 🎥 Heart of the Program
+**Digital preservation · Oral history · Interactive exhibit**
+
+An alumni-led documentary and historical preservation initiative documenting the history of engineering diversity programs and the communities built around them.
+
+- Co-produce a long-term documentary and digital preservation initiative.
+- Collected and preserved 1,100+ historical photographs and artifacts (31 GB).
+- Supported the development of an alumni registry and archival database.
+- Completed 11+ formal interviews and gathered 100+ personal reflections.
+- Contribute to the development of a virtual exhibit and long-term digital archive.
+
+🔗 **Explore the virtual exhibit:** [Heart of the Program](https://cpnewkirk.github.io/heart-of-the-program-virtual-exhibit/)
 
 ---
 
-### 😄 More About Me
-- Pronouns: he/him  
-- ⚡ Fun fact: I take circus classes and volunteer at the National Museum of the American Latino  
+### 🧩 Engineering Through Latino Culture
+**STEM education · Engineering design · Curriculum development**
+
+A collection of hands-on engineering design challenges rooted in Latino history, culture, and contributions to science and technology.
+
+- Developed educational activities connecting engineering principles with cultural heritage and historical figures.
+- Designed hands-on challenges with material constraints, design tradeoffs, judging rubrics, and facilitator guidance.
+- Created age-adjusted learning experiences supporting different levels of technical understanding.
+- Focused on making engineering approachable through culturally relevant educational programming.
+
+🔗 **Explore the activities:** [Activities Site](https://www.livingarchivelabs.com/#/activities)
 
 ---
 
-### 🌱 What I Care About
-I’m passionate about building technology that is not only scalable and efficient, but also meaningful—especially platforms that foster **community, culture, and connection**.
+### 🎮 Chao in Space II
+**JavaScript fan game · Browser-based game development**
+
+A browser-based game platform combining multiple minigames into one explorable overworld.
+
+- Engineered a browser-based game platform combining memory, pet care, platformer, and runner minigames.
+- Designed cross-game state management to coordinate gameplay systems and user progression.
+- Integrated independently built game modules into a cohesive interactive experience.
+- Refactored tutorial-based code into reusable structures.
+- Tested with 10 users, identifying performance and usability improvements across gameplay modes.
+
+🔗 **Play here:** [Chao in Space II](https://cpnewkirk.github.io/myGame/)  
+🔗 **Repository:** [GitHub](https://github.com/cpnewkirk/myGame)
+
+---
+
+### 🎮 The Despair Debacle: Origins
+**Godot · Interactive storytelling · Narrative design**
+
+A mystery visual novel exploring interactive storytelling through branching dialogue, puzzles, and player decisions.
+
+- Built an interactive story-based game with branching dialogue and puzzle mechanics.
+- Implemented scene transitions, dialogue systems, and core gameplay logic.
+- Designed narrative interactions that encourage exploration and decision-making.
+- Customized animations and integrated external assets for an immersive experience.
+
+🔗 **Play here:** [The Despair Debacle: Origins](https://cpnewkirk.itch.io/the-despair-debacle-origins)  
+🔗 **Repository:** [GitHub](https://github.com/cpnewkirk/The-Despair-Debacle-Origins)
+
+---
+
+### 📱 Trivia Master
+**Unity · Android · Firebase Firestore**
+
+A cloud-connected Android trivia application using Firebase to manage and retrieve gameplay content.
+
+- Integrated Firestore for dynamic trivia question storage and retrieval.
+- Developed gameplay flow and interactive UI for trivia sessions.
+- Deployed as an installable Android APK and tested across five users on five devices.
+
+🔗 **APK:** [Download Trivia Master](https://drive.google.com/drive/folders/1849ss-7dQaf6eMoItCsymTqHbl3yrixx?usp=drive_link)  
+🔗 **Repository:** [GitHub](https://github.com/cpnewkirk/Trivia-Master)
+
+---
+
+### 🌐 Personal Portfolio Website
+**React · Web development · Interaction design**
+
+A responsive personal website showcasing technical projects, creative work, community initiatives, and professional experience.
+
+- Developed reusable component-based architecture using React.
+- Implemented responsive design for desktop and mobile devices.
+- Integrated dynamic content and project navigation.
+- Designed a cohesive presentation of technical and creative work.
+
+🔗 **Live:** [Portfolio Website](https://cpnewkirk.github.io/myWebsite/)  
+🔗 **Repository:** [GitHub](https://github.com/cpnewkirk/myWebsite)
+
+---
+
+## 🌎 Community & Cultural Engagement
+
+- 🏛️ **Smithsonian National Museum of the American Latino:** Volunteer and certified tour guide supporting visitor engagement, educational programming, and public interpretation.
+- 🤝 **SHPE Washington D.C.:** President, leading a 258-member professional engineering chapter focused on leadership development, professional advancement, and community outreach.
+- 🎥 **Heart of the Program:** Co-Creative Producer, supporting community-led historical preservation and documentary storytelling.
+
+---
+
+## 💬 Ask Me About
+
+- Museum technology and interactive exhibit design
+- Digital preservation and archival storytelling
+- React, Python, APIs, and cloud architecture
+- Human-centered design and accessible technology
+- Community-driven technology and STEM education
+- Game development and interactive experiences
+
+---
+
+## 😄 Beyond the Keyboard
+
+- Pronouns: he/him
+- 🏛️ Museum volunteer and certified tour guide
+- 🎪 Taking circus classes
+- 🎮 Enjoy building games and interactive experiences
+- 📚 Interested in history, genealogy, cultural heritage, and storytelling
+
+---
+
+## 🌱 What I Care About
+
+I believe technology can do more than solve technical problems. It can preserve stories, connect communities, and create new ways for people to engage with history and culture.
+
+I'm interested in building experiences that bring together engineering, interaction design, and human stories, particularly in museums, archives, and cultural institutions.
+
+---
+
+## 🤝 Let's Connect
+
+- 🌐 [Living Archive Labs](https://livingarchivelabs.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/cpnewkirk/)
+- 💻 [GitHub](https://github.com/cpnewkirk)
+- 🔗 [Linktree](https://linktr.ee/cpnewkirk)
